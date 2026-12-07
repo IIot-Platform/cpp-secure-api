@@ -83,7 +83,7 @@ std::string handle_logout(const std::string& auth) {
     return http_response(200, R"({"ok":true})");
 }
 
-Основной цикл сервера (упрощённо, без разбора заголовков - показано ключевое):
+// Основной цикл сервера (упрощённо, без разбора заголовков - показано ключевое):
 int main() {
     SSL_library_init();
     SSL_CTX* ctx = SSL_CTX_new(TLS_server_method());

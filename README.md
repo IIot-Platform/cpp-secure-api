@@ -79,11 +79,11 @@ sequenceDiagram
 
 ## Requirements
 
-C++17 compiler (GCC 7+, Clang 5+, MSVC 19.14+)
-OpenSSL 1.1.1 or newer (libssl-dev on Debian/Ubuntu)
-nlohmann/json (header-only, bundled or via package manager)
-CMake 3.14+ (recommended) or plain g++
-Install dependencies (Ubuntu/Debian)
+- **C++17** compiler (GCC 7+, Clang 5+, MSVC 19.14+)
+- **OpenSSL** 1.1.1 or newer (libssl-dev on Debian/Ubuntu)
+- **CMake** 3.14+ (recommended) or plain g++
+- **nlohmann/json** - will be fetched automatically via CMake FetchContent if not installed system-wide
+- Install dependencies (Ubuntu/Debian)
 
 ```dash
 sudo apt update
@@ -174,7 +174,7 @@ Before deploying this pattern to production, add the following layers:
 
 ## Further reading
 
-* Full architectural breakdown (with trade-offs and IIoT context): iiotplatform.io - [Secure C++ API pattern](https://iiotplatform.io/)
+* Full architectural breakdown (with trade-offs and IIoT context): iiotplatform.io - [Secure C++ API pattern](https://iiotplatform.io/architecture/design_pattern-secure-cpp-api)
 * OWASP Authentication Cheat Sheet
 * RFC 7519 - JSON Web Token (JWT)
 * NCSC guidance on authentication
