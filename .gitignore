@@ -1,0 +1,80 @@
+# ============================================
+# Build artifacts
+# ============================================
+build/
+cmake-build-*/
+out/
+CMakeFiles/
+CMakeCache.txt
+CMakeOutput.log
+CMakeError.log
+Makefile
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+*.lib
+*.exe
+
+# Скомпилированные бинарники проекта
+server
+client
+*.out
+
+# ============================================
+# IDE and editor files
+# ============================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+*.code-workspace
+
+# ============================================
+# OS files
+# ============================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ============================================
+# 🔒 SECURITY: Keys and certificates (CRITICAL!)
+# ============================================
+# Приватные ключи НИКОГДА не коммитятся
+*.key
+*.pem
+*.p12
+*.pfx
+*.keystore
+
+# Публичные сертификаты можно коммитить (для примера),
+# но локально сгенерированные лучше игнорировать
+server.crt
+ca.crt
+
+# ============================================
+# Logs and dumps
+# ============================================
+*.log
+*.dump
+*.pcap
+*.pcapng
+
+# ============================================
+# Dependencies (if vendored locally)
+# ============================================
+vcpkg_installed/
+_deps/
+third_party/
+!third_party/CMakeLists.txt
+
+# ============================================
+# Package manager caches
+# ============================================
+.vcpkg/
+conan/
